@@ -16,7 +16,7 @@ Two free lite agent skills and a tiny MCP server, published by **Kravonix Studio
 
 ## Install the skills
 ```bash
-npx skills add <owner>/kravonix-lite-skills
+npx skills add kravonixstudio-wq/kravonix-lite-skills
 ```
 (or copy either `SKILL.md` folder into your agent's skills directory.)
 
